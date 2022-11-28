@@ -1,4 +1,6 @@
-# Documentation
+# Documentation (1.0.2)
+
+Documentation for 2.0.0 is currently being worked on.
 
 ## Table of Contents
 * [Functions](#Functions)
